@@ -27,29 +27,29 @@ This project was created in my personal capacity. Should you have any questions 
 <!-- STATE_BREAKDOWN:START -->
 ## Statewide Breakdown
 
-Number of 287(g) agreements per state, by support type. *Last updated: 2026-11-29 22:59 UTC — 40 states, 2817 total agreements (source: `ParticipatingAgenciesSheet11232026pm.xlsx`).*
+Number of 287(g) agreements per state, by support type. *Last updated: 2026-12-01 06:25 UTC — 40 states, 2836 total agreements (source: `ParticipatingAgenciesSheet11302026pm.xlsx`).*
 
 | State | Task Force Model | Warrant Service Officer | Jail Enforcement Model | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Texas | 373 | 156 | 56 | 585 |
+| Texas | 377 | 157 | 58 | 592 |
 | Florida | 281 | 64 | 10 | 355 |
-| Arkansas | 128 | 44 | 12 | 184 |
-| Missouri | 161 | 12 | 4 | 177 |
-| Tennessee | 79 | 85 | 9 | 173 |
-| Georgia | 108 | 27 | 22 | 157 |
-| Pennsylvania | 148 | 3 | 0 | 151 |
-| Oklahoma | 129 | 7 | 5 | 141 |
+| Arkansas | 129 | 44 | 12 | 185 |
+| Missouri | 163 | 12 | 4 | 179 |
+| Tennessee | 80 | 85 | 9 | 174 |
+| Georgia | 110 | 27 | 22 | 159 |
+| Pennsylvania | 149 | 3 | 0 | 152 |
+| Oklahoma | 131 | 7 | 6 | 144 |
 | Louisiana | 100 | 9 | 7 | 116 |
 | Alabama | 84 | 9 | 11 | 104 |
 | South Carolina | 56 | 16 | 3 | 75 |
 | Mississippi | 62 | 7 | 4 | 73 |
 | Kentucky | 56 | 2 | 3 | 61 |
 | Kansas | 26 | 30 | 4 | 60 |
-| Indiana | 40 | 6 | 3 | 49 |
+| Indiana | 41 | 6 | 3 | 50 |
 | West Virginia | 43 | 1 | 0 | 44 |
 | North Carolina | 14 | 20 | 3 | 37 |
 | New Hampshire | 31 | 0 | 0 | 31 |
-| Ohio | 21 | 3 | 1 | 25 |
+| Ohio | 22 | 3 | 1 | 26 |
 | Wisconsin | 0 | 19 | 5 | 24 |
 | North Dakota | 18 | 2 | 1 | 21 |
 | Virginia | 19 | 2 | 0 | 21 |
@@ -71,7 +71,7 @@ Number of 287(g) agreements per state, by support type. *Last updated: 2026-11-2
 | Colorado | 0 | 0 | 1 | 1 |
 | Massachusetts | 0 | 0 | 1 | 1 |
 | New York | 0 | 0 | 1 | 1 |
-| **All states** | **2052** | **580** | **185** | **2817** |
+| **All states** | **2067** | **581** | **188** | **2836** |
 
 <!-- STATE_BREAKDOWN:END -->
 ## Purpose
