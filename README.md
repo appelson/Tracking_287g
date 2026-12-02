@@ -27,7 +27,7 @@ This project was created in my personal capacity. Should you have any questions 
 <!-- STATE_BREAKDOWN:START -->
 ## Statewide Breakdown
 
-Number of 287(g) agreements per state, by support type. *Last updated: 2026-12-01 06:25 UTC — 40 states, 2836 total agreements (source: `ParticipatingAgenciesSheet11302026pm.xlsx`).*
+Number of 287(g) agreements per state, by support type. *Last updated: 2026-12-02 13:57 UTC — 40 states, 2836 total agreements (source: `ParticipatingAgenciesSheet11302026pm.xlsx`).*
 
 | State | Task Force Model | Warrant Service Officer | Jail Enforcement Model | Total |
 | --- | ---: | ---: | ---: | ---: |
