@@ -27,36 +27,36 @@ This project was created in my personal capacity. Should you have any questions 
 <!-- STATE_BREAKDOWN:START -->
 ## Statewide Breakdown
 
-Number of 287(g) agreements per state, by support type. *Last updated: 2026-12-03 18:08 UTC — 40 states, 2836 total agreements (source: `ParticipatingAgenciesSheet11302026pm.xlsx`).*
+Number of 287(g) agreements per state, by support type. *Last updated: 2026-12-04 23:23 UTC — 40 states, 2853 total agreements (source: `ParticipatingAgencySheet12032026pm.xlsx`).*
 
 | State | Task Force Model | Warrant Service Officer | Jail Enforcement Model | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Texas | 377 | 157 | 58 | 592 |
+| Texas | 382 | 158 | 60 | 600 |
 | Florida | 281 | 64 | 10 | 355 |
-| Arkansas | 129 | 44 | 12 | 185 |
+| Arkansas | 130 | 44 | 12 | 186 |
 | Missouri | 163 | 12 | 4 | 179 |
 | Tennessee | 80 | 85 | 9 | 174 |
-| Georgia | 110 | 27 | 22 | 159 |
-| Pennsylvania | 149 | 3 | 0 | 152 |
+| Georgia | 111 | 27 | 22 | 160 |
+| Pennsylvania | 150 | 3 | 0 | 153 |
 | Oklahoma | 131 | 7 | 6 | 144 |
-| Louisiana | 100 | 9 | 7 | 116 |
-| Alabama | 84 | 9 | 11 | 104 |
-| South Carolina | 56 | 16 | 3 | 75 |
+| Louisiana | 101 | 9 | 7 | 117 |
+| Alabama | 85 | 9 | 11 | 105 |
+| South Carolina | 57 | 16 | 3 | 76 |
 | Mississippi | 62 | 7 | 4 | 73 |
 | Kentucky | 56 | 2 | 3 | 61 |
-| Kansas | 26 | 30 | 4 | 60 |
+| Kansas | 27 | 30 | 4 | 61 |
 | Indiana | 41 | 6 | 3 | 50 |
 | West Virginia | 43 | 1 | 0 | 44 |
 | North Carolina | 14 | 20 | 3 | 37 |
-| New Hampshire | 31 | 0 | 0 | 31 |
+| New Hampshire | 32 | 0 | 0 | 32 |
 | Ohio | 22 | 3 | 1 | 26 |
 | Wisconsin | 0 | 19 | 5 | 24 |
 | North Dakota | 18 | 2 | 1 | 21 |
 | Virginia | 19 | 2 | 0 | 21 |
 | Wyoming | 11 | 8 | 2 | 21 |
 | Utah | 8 | 8 | 4 | 20 |
+| South Dakota | 14 | 4 | 2 | 20 |
 | Nebraska | 15 | 2 | 2 | 19 |
-| South Dakota | 13 | 4 | 2 | 19 |
 | Idaho | 5 | 11 | 1 | 17 |
 | Arizona | 1 | 4 | 5 | 10 |
 | Minnesota | 6 | 2 | 1 | 9 |
@@ -71,7 +71,7 @@ Number of 287(g) agreements per state, by support type. *Last updated: 2026-12-0
 | Colorado | 0 | 0 | 1 | 1 |
 | Massachusetts | 0 | 0 | 1 | 1 |
 | New York | 0 | 0 | 1 | 1 |
-| **All states** | **2067** | **581** | **188** | **2836** |
+| **All states** | **2081** | **582** | **190** | **2853** |
 
 <!-- STATE_BREAKDOWN:END -->
 ## Purpose
