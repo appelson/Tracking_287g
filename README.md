@@ -27,35 +27,35 @@ This project was created in my personal capacity. Should you have any questions 
 <!-- STATE_BREAKDOWN:START -->
 ## Statewide Breakdown
 
-Number of 287(g) agreements per state, by support type. *Last updated: 2026-12-06 23:12 UTC — 40 states, 2853 total agreements (source: `ParticipatingAgencySheet12032026pm.xlsx`).*
+Number of 287(g) agreements per state, by support type. *Last updated: 2026-12-08 04:58 UTC — 40 states, 2850 total agreements (source: `ParticipatingAgenciesSheet12072026.xlsx`).*
 
 | State | Task Force Model | Warrant Service Officer | Jail Enforcement Model | Total |
 | --- | ---: | ---: | ---: | ---: |
 | Texas | 382 | 158 | 60 | 600 |
 | Florida | 281 | 64 | 10 | 355 |
 | Arkansas | 130 | 44 | 12 | 186 |
-| Missouri | 163 | 12 | 4 | 179 |
+| Missouri | 163 | 12 | 5 | 180 |
 | Tennessee | 80 | 85 | 9 | 174 |
-| Georgia | 111 | 27 | 22 | 160 |
+| Georgia | 110 | 27 | 21 | 158 |
 | Pennsylvania | 150 | 3 | 0 | 153 |
-| Oklahoma | 131 | 7 | 6 | 144 |
+| Oklahoma | 132 | 7 | 6 | 145 |
 | Louisiana | 101 | 9 | 7 | 117 |
 | Alabama | 85 | 9 | 11 | 105 |
 | South Carolina | 57 | 16 | 3 | 76 |
 | Mississippi | 62 | 7 | 4 | 73 |
-| Kentucky | 56 | 2 | 3 | 61 |
-| Kansas | 27 | 30 | 4 | 61 |
+| Kentucky | 57 | 2 | 3 | 62 |
+| Kansas | 27 | 30 | 2 | 59 |
 | Indiana | 41 | 6 | 3 | 50 |
 | West Virginia | 43 | 1 | 0 | 44 |
 | North Carolina | 14 | 20 | 3 | 37 |
-| New Hampshire | 32 | 0 | 0 | 32 |
+| New Hampshire | 31 | 0 | 0 | 31 |
 | Ohio | 22 | 3 | 1 | 26 |
 | Wisconsin | 0 | 19 | 5 | 24 |
 | North Dakota | 18 | 2 | 1 | 21 |
-| Virginia | 19 | 2 | 0 | 21 |
 | Wyoming | 11 | 8 | 2 | 21 |
 | Utah | 8 | 8 | 4 | 20 |
 | South Dakota | 14 | 4 | 2 | 20 |
+| Virginia | 18 | 2 | 0 | 20 |
 | Nebraska | 15 | 2 | 2 | 19 |
 | Idaho | 5 | 11 | 1 | 17 |
 | Arizona | 1 | 4 | 5 | 10 |
@@ -71,7 +71,7 @@ Number of 287(g) agreements per state, by support type. *Last updated: 2026-12-0
 | Colorado | 0 | 0 | 1 | 1 |
 | Massachusetts | 0 | 0 | 1 | 1 |
 | New York | 0 | 0 | 1 | 1 |
-| **All states** | **2081** | **582** | **190** | **2853** |
+| **All states** | **2080** | **582** | **188** | **2850** |
 
 <!-- STATE_BREAKDOWN:END -->
 ## Purpose
