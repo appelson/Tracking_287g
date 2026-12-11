@@ -27,24 +27,24 @@ This project was created in my personal capacity. Should you have any questions 
 <!-- STATE_BREAKDOWN:START -->
 ## Statewide Breakdown
 
-Number of 287(g) agreements per state, by support type. *Last updated: 2026-12-09 02:10 UTC — 40 states, 2850 total agreements (source: `ParticipatingAgenciesSheet12072026.xlsx`).*
+Number of 287(g) agreements per state, by support type. *Last updated: 2026-12-11 08:27 UTC — 40 states, 2858 total agreements (source: `participatingAgencies12102026.xlsx`).*
 
 | State | Task Force Model | Warrant Service Officer | Jail Enforcement Model | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Texas | 382 | 158 | 60 | 600 |
+| Texas | 385 | 159 | 60 | 604 |
 | Florida | 281 | 64 | 10 | 355 |
 | Arkansas | 130 | 44 | 12 | 186 |
 | Missouri | 163 | 12 | 5 | 180 |
-| Tennessee | 80 | 85 | 9 | 174 |
-| Georgia | 110 | 27 | 21 | 158 |
+| Tennessee | 82 | 85 | 9 | 176 |
+| Georgia | 111 | 27 | 21 | 159 |
 | Pennsylvania | 150 | 3 | 0 | 153 |
 | Oklahoma | 132 | 7 | 6 | 145 |
-| Louisiana | 101 | 9 | 7 | 117 |
-| Alabama | 85 | 9 | 11 | 105 |
-| South Carolina | 57 | 16 | 3 | 76 |
+| Louisiana | 102 | 9 | 7 | 118 |
+| Alabama | 86 | 9 | 11 | 106 |
+| South Carolina | 58 | 16 | 3 | 77 |
 | Mississippi | 62 | 7 | 4 | 73 |
-| Kentucky | 57 | 2 | 3 | 62 |
-| Kansas | 27 | 30 | 2 | 59 |
+| Kentucky | 58 | 2 | 3 | 63 |
+| Kansas | 27 | 29 | 1 | 57 |
 | Indiana | 41 | 6 | 3 | 50 |
 | West Virginia | 43 | 1 | 0 | 44 |
 | North Carolina | 14 | 20 | 3 | 37 |
@@ -53,10 +53,10 @@ Number of 287(g) agreements per state, by support type. *Last updated: 2026-12-0
 | Wisconsin | 0 | 19 | 5 | 24 |
 | North Dakota | 18 | 2 | 1 | 21 |
 | Wyoming | 11 | 8 | 2 | 21 |
-| Utah | 8 | 8 | 4 | 20 |
-| South Dakota | 14 | 4 | 2 | 20 |
 | Virginia | 18 | 2 | 0 | 20 |
+| Utah | 8 | 8 | 4 | 20 |
 | Nebraska | 15 | 2 | 2 | 19 |
+| South Dakota | 14 | 4 | 1 | 19 |
 | Idaho | 5 | 11 | 1 | 17 |
 | Arizona | 1 | 4 | 5 | 10 |
 | Minnesota | 6 | 2 | 1 | 9 |
@@ -71,7 +71,7 @@ Number of 287(g) agreements per state, by support type. *Last updated: 2026-12-0
 | Colorado | 0 | 0 | 1 | 1 |
 | Massachusetts | 0 | 0 | 1 | 1 |
 | New York | 0 | 0 | 1 | 1 |
-| **All states** | **2080** | **582** | **188** | **2850** |
+| **All states** | **2090** | **582** | **186** | **2858** |
 
 <!-- STATE_BREAKDOWN:END -->
 ## Purpose
