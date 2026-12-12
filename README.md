@@ -27,23 +27,23 @@ This project was created in my personal capacity. Should you have any questions 
 <!-- STATE_BREAKDOWN:START -->
 ## Statewide Breakdown
 
-Number of 287(g) agreements per state, by support type. *Last updated: 2026-12-11 08:27 UTC — 40 states, 2858 total agreements (source: `participatingAgencies12102026.xlsx`).*
+Number of 287(g) agreements per state, by support type. *Last updated: 2026-12-12 08:23 UTC — 40 states, 2864 total agreements (source: `participatingAgencies.xlsx`).*
 
 | State | Task Force Model | Warrant Service Officer | Jail Enforcement Model | Total |
 | --- | ---: | ---: | ---: | ---: |
-| Texas | 385 | 159 | 60 | 604 |
+| Texas | 385 | 160 | 59 | 604 |
 | Florida | 281 | 64 | 10 | 355 |
 | Arkansas | 130 | 44 | 12 | 186 |
 | Missouri | 163 | 12 | 5 | 180 |
-| Tennessee | 82 | 85 | 9 | 176 |
+| Tennessee | 85 | 85 | 9 | 179 |
 | Georgia | 111 | 27 | 21 | 159 |
-| Pennsylvania | 150 | 3 | 0 | 153 |
+| Pennsylvania | 151 | 3 | 0 | 154 |
 | Oklahoma | 132 | 7 | 6 | 145 |
 | Louisiana | 102 | 9 | 7 | 118 |
 | Alabama | 86 | 9 | 11 | 106 |
-| South Carolina | 58 | 16 | 3 | 77 |
+| South Carolina | 59 | 16 | 3 | 78 |
 | Mississippi | 62 | 7 | 4 | 73 |
-| Kentucky | 58 | 2 | 3 | 63 |
+| Kentucky | 59 | 2 | 3 | 64 |
 | Kansas | 27 | 29 | 1 | 57 |
 | Indiana | 41 | 6 | 3 | 50 |
 | West Virginia | 43 | 1 | 0 | 44 |
@@ -71,7 +71,7 @@ Number of 287(g) agreements per state, by support type. *Last updated: 2026-12-1
 | Colorado | 0 | 0 | 1 | 1 |
 | Massachusetts | 0 | 0 | 1 | 1 |
 | New York | 0 | 0 | 1 | 1 |
-| **All states** | **2090** | **582** | **186** | **2858** |
+| **All states** | **2096** | **583** | **185** | **2864** |
 
 <!-- STATE_BREAKDOWN:END -->
 ## Purpose
