@@ -27,42 +27,42 @@ This project was created in my personal capacity. Should you have any questions 
 <!-- STATE_BREAKDOWN:START -->
 ## Statewide Breakdown
 
-Number of 287(g) agreements per state, by support type. *Last updated: 2026-12-16 08:22 UTC — 40 states, 2864 total agreements (source: `participatingAgencies.xlsx`).*
+Number of 287(g) agreements per state, by support type. *Last updated: 2026-12-16 23:49 UTC — 40 states, 2878 total agreements (source: `participatingAgencies121626.xlsx`).*
 
 | State | Task Force Model | Warrant Service Officer | Jail Enforcement Model | Total |
 | --- | ---: | ---: | ---: | ---: |
 | Texas | 385 | 160 | 59 | 604 |
-| Florida | 281 | 64 | 10 | 355 |
+| Florida | 282 | 64 | 10 | 356 |
 | Arkansas | 130 | 44 | 12 | 186 |
 | Missouri | 163 | 12 | 5 | 180 |
-| Tennessee | 85 | 85 | 9 | 179 |
-| Georgia | 111 | 27 | 21 | 159 |
+| Tennessee | 86 | 85 | 9 | 180 |
+| Georgia | 112 | 27 | 21 | 160 |
 | Pennsylvania | 151 | 3 | 0 | 154 |
-| Oklahoma | 132 | 7 | 6 | 145 |
+| Oklahoma | 133 | 6 | 6 | 145 |
 | Louisiana | 102 | 9 | 7 | 118 |
-| Alabama | 86 | 9 | 11 | 106 |
-| South Carolina | 59 | 16 | 3 | 78 |
+| Alabama | 87 | 9 | 11 | 107 |
+| South Carolina | 60 | 16 | 3 | 79 |
 | Mississippi | 62 | 7 | 4 | 73 |
-| Kentucky | 59 | 2 | 3 | 64 |
+| Kentucky | 64 | 2 | 3 | 69 |
 | Kansas | 27 | 29 | 1 | 57 |
-| Indiana | 41 | 6 | 3 | 50 |
+| Indiana | 43 | 6 | 3 | 52 |
 | West Virginia | 43 | 1 | 0 | 44 |
-| North Carolina | 14 | 20 | 3 | 37 |
-| New Hampshire | 31 | 0 | 0 | 31 |
+| North Carolina | 15 | 20 | 3 | 38 |
+| New Hampshire | 32 | 0 | 0 | 32 |
 | Ohio | 22 | 3 | 1 | 26 |
 | Wisconsin | 0 | 19 | 5 | 24 |
 | North Dakota | 18 | 2 | 1 | 21 |
 | Wyoming | 11 | 8 | 2 | 21 |
-| Virginia | 18 | 2 | 0 | 20 |
 | Utah | 8 | 8 | 4 | 20 |
+| South Dakota | 15 | 4 | 1 | 20 |
 | Nebraska | 15 | 2 | 2 | 19 |
-| South Dakota | 14 | 4 | 1 | 19 |
+| Virginia | 16 | 2 | 0 | 18 |
 | Idaho | 5 | 11 | 1 | 17 |
 | Arizona | 1 | 4 | 5 | 10 |
 | Minnesota | 6 | 2 | 1 | 9 |
 | Montana | 5 | 3 | 0 | 8 |
 | Michigan | 4 | 4 | 0 | 8 |
-| Iowa | 5 | 1 | 0 | 6 |
+| Iowa | 5 | 2 | 0 | 7 |
 | Nevada | 0 | 5 | 1 | 6 |
 | Northern Mariana Islands | 1 | 0 | 1 | 2 |
 | Alaska | 0 | 2 | 0 | 2 |
@@ -71,7 +71,7 @@ Number of 287(g) agreements per state, by support type. *Last updated: 2026-12-1
 | Colorado | 0 | 0 | 1 | 1 |
 | Massachusetts | 0 | 0 | 1 | 1 |
 | New York | 0 | 0 | 1 | 1 |
-| **All states** | **2096** | **583** | **185** | **2864** |
+| **All states** | **2110** | **583** | **185** | **2878** |
 
 <!-- STATE_BREAKDOWN:END -->
 ## Purpose
